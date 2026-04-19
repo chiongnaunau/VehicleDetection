@@ -1,0 +1,21 @@
+# Dataset
+data/
+
+# Tạm thời và Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/
+temp/
+
+# Kết quả huấn luyện (Nên giữ lại weights/ và assets/ riêng biệt)
+runs/
+
+# Môi trường ảo (nếu có)
+venv/
+.venv/
+env/
+
+# Files hệ thống
+.DS_Store
+Thumbs.db
